@@ -1,0 +1,14 @@
+{
+  "pages_small": 256,
+  "pages_large": 16384,
+  "uniform_w300_small": 175.73,
+  "uniform_w300_large": 297.55,
+  "clustered_w300_small": 5.8,
+  "clustered_w300_large": 5.74,
+  "skewed_w300_large": 187.55,
+  "uniform_w3000_small_frac": 1.0,
+  "uniform_w3000_large_frac": 0.1674,
+  "max_rel_err_vs_formula": 0.0532,
+  "parent_unchanged": 1,
+  "readback_failures": 0
+}
